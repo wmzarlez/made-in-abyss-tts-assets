@@ -1,0 +1,39 @@
+{
+  "usage": "TTS Custom Dice: create a Custom D6 and use hanging_stickman_D6_tts_texture.png as the image. faces_1024 contains the six source faces.",
+  "template_source": "E:/SteamLibrary/steamapps/common/Tabletop Simulator/Modding/Dice Templates/D6.png",
+  "notes": "Background guide lines removed. Neck shortened. No terminal crossbars on limbs. Each value is cropped and centered independently. Corner value number enlarged.",
+  "mapping": {
+    "6": "full upside-down stickman",
+    "5": "head removed",
+    "4": "head plus one arm removed",
+    "3": "head plus both arms removed",
+    "2": "torso removed, two legs remain",
+    "1": "viewer-left leg removed, one leg remains"
+  },
+  "faces": [
+    {
+      "value": 1,
+      "face": "faces_1024/1_hanging_stickman.png"
+    },
+    {
+      "value": 2,
+      "face": "faces_1024/2_hanging_stickman.png"
+    },
+    {
+      "value": 3,
+      "face": "faces_1024/3_hanging_stickman.png"
+    },
+    {
+      "value": 4,
+      "face": "faces_1024/4_hanging_stickman.png"
+    },
+    {
+      "value": 5,
+      "face": "faces_1024/5_hanging_stickman.png"
+    },
+    {
+      "value": 6,
+      "face": "faces_1024/6_hanging_stickman.png"
+    }
+  ]
+}

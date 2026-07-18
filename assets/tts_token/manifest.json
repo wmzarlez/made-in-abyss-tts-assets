@@ -1,0 +1,115 @@
+{
+  "usage": "Tabletop Simulator Custom Tile: Type=Circle; Top Image=solid_front/<id>.png; Bottom Image=solid_back/<id>.png; Thickness around 0.12-0.18 works well.",
+  "source": "D:\\桌游\\来自深渊桌游\\codex\\icon_system\\png\\badges_512",
+  "recommended": "solid_front and solid_back",
+  "tokens": [
+    {
+      "id": "action",
+      "label": "行动",
+      "front": "solid_front/action.png",
+      "back": "solid_back/action.png"
+    },
+    {
+      "id": "supply",
+      "label": "物资",
+      "front": "solid_front/supply.png",
+      "back": "solid_back/supply.png"
+    },
+    {
+      "id": "combat",
+      "label": "战力",
+      "front": "solid_front/combat.png",
+      "back": "solid_back/combat.png"
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "front": "solid_front/attack.png",
+      "back": "solid_back/attack.png"
+    },
+    {
+      "id": "defense",
+      "label": "防御",
+      "front": "solid_front/defense.png",
+      "back": "solid_back/defense.png"
+    },
+    {
+      "id": "life",
+      "label": "生命",
+      "front": "solid_front/life.png",
+      "back": "solid_back/life.png"
+    },
+    {
+      "id": "damage",
+      "label": "伤害",
+      "front": "solid_front/damage.png",
+      "back": "solid_back/damage.png"
+    },
+    {
+      "id": "value",
+      "label": "价值",
+      "front": "solid_front/value.png",
+      "back": "solid_back/value.png"
+    },
+    {
+      "id": "longing",
+      "label": "憧憬",
+      "front": "solid_front/longing.png",
+      "back": "solid_back/longing.png"
+    },
+    {
+      "id": "curse",
+      "label": "上升负荷",
+      "front": "solid_front/curse.png",
+      "back": "solid_back/curse.png"
+    },
+    {
+      "id": "self",
+      "label": "自身",
+      "front": "solid_front/self.png",
+      "back": "solid_back/self.png"
+    },
+    {
+      "id": "member",
+      "label": "队员",
+      "front": "solid_front/member.png",
+      "back": "solid_back/member.png"
+    },
+    {
+      "id": "all_team",
+      "label": "全队",
+      "front": "solid_front/all_team.png",
+      "back": "solid_back/all_team.png"
+    },
+    {
+      "id": "player_team",
+      "label": "玩家队伍",
+      "front": "solid_front/player_team.png",
+      "back": "solid_back/player_team.png"
+    },
+    {
+      "id": "leader",
+      "label": "队首",
+      "front": "solid_front/leader.png",
+      "back": "solid_back/leader.png"
+    },
+    {
+      "id": "despair",
+      "label": "绝望",
+      "front": "solid_front/despair.png",
+      "back": "solid_back/despair.png"
+    },
+    {
+      "id": "hunger",
+      "label": "饥饿",
+      "front": "solid_front/hunger.png",
+      "back": "solid_back/hunger.png"
+    },
+    {
+      "id": "bone",
+      "label": "骸骨",
+      "front": "solid_front/bone.png",
+      "back": "solid_back/bone.png"
+    }
+  ]
+}

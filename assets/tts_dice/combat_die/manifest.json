@@ -1,0 +1,62 @@
+{
+  "usage": "TTS Custom Dice: create Custom Dice D6 and use combat_die_D6_tts_texture.png as the image. faces_1024 contains individual source faces; rule_icons contains small inline icons for Markdown/rulebook use.",
+  "template_source": "E:/SteamLibrary/steamapps/common/Tabletop Simulator/Modding/Dice Templates/D6.png",
+  "notes": "Background paper guide lines removed.",
+  "faces": [
+    {
+      "id": "01_attack_defense",
+      "label": "攻击防御",
+      "symbols": [
+        "attack",
+        "defense"
+      ],
+      "face": "faces_1024/01_attack_defense.png",
+      "rule_icon": "rule_icons/01_attack_defense.png"
+    },
+    {
+      "id": "02_attack_attack",
+      "label": "攻击攻击",
+      "symbols": [
+        "attack",
+        "attack"
+      ],
+      "face": "faces_1024/02_attack_attack.png",
+      "rule_icon": "rule_icons/02_attack_attack.png"
+    },
+    {
+      "id": "03_defense_defense",
+      "label": "防御防御",
+      "symbols": [
+        "defense",
+        "defense"
+      ],
+      "face": "faces_1024/03_defense_defense.png",
+      "rule_icon": "rule_icons/03_defense_defense.png"
+    },
+    {
+      "id": "04_attack",
+      "label": "攻击",
+      "symbols": [
+        "attack"
+      ],
+      "face": "faces_1024/04_attack.png",
+      "rule_icon": "rule_icons/04_attack.png"
+    },
+    {
+      "id": "05_defense",
+      "label": "防御",
+      "symbols": [
+        "defense"
+      ],
+      "face": "faces_1024/05_defense.png",
+      "rule_icon": "rule_icons/05_defense.png"
+    },
+    {
+      "id": "06_blank",
+      "label": "空",
+      "symbols": [],
+      "face": "faces_1024/06_blank.png",
+      "rule_icon": "rule_icons/06_blank.png"
+    }
+  ]
+}
